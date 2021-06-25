@@ -7,11 +7,11 @@
 *      smtp.?????.com.br                        *
 ************************************************;
 
-%macro GeraEmail();
-	TITLE " ";
-	options emailsys=smtp emailhost='smtp.?????.com' emailport=25;
-	FILENAME OUTPUT EMAIL
-	SUBJECT = "SEU CABECALHO"
+%macro GeraEmail();</br>
+	TITLE " ";</br>
+	options emailsys=smtp emailhost='smtp.?????.com' emailport=25;</br>
+	FILENAME OUTPUT EMAIL</br>
+	SUBJECT = "SEU CABECALHO"</br>
 	attach=("endereco/nome_anexo.xlsx" content_type="application/xlsx")
 	FROM = "remetente@remetente.com.br"
 	TO=('destinatario1@remetente.com.br', 'destinatario2@remetente.com.br'
